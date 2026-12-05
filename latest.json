@@ -1,6 +1,6 @@
 {
- "version": 26,
- "sha256": "a2bf3c1ab0ad499d025b4a6af7972cdedd1a998650a39ec5b742777351a99033",
- "signature": "d29a5001e000e71f2141ffd9412da72cce0b3cc81ff47690f6f325a6b8d5f87e1fe7ebf95cc97382197d3a178a7176413b5ce5322be547bd1373caf85ac25305",
- "notes": "Testar att uppdateringen fungerar."
+ "version": 27,
+ "sha256": "0f9b3bb7989e858d3ef4ed5c90c53eaa3d80adfc0786756b8ed17db4555698d3",
+ "signature": "4bb2f4534a543d75ee322fc0d75151c8944bdd4a6ba8158ecead6a2644e4433e3717ca76e3ff265358bcc87dc096e4ea1f4325fe1af3108ed26dff175e7e9b07",
+ "notes": "Stream-m\u00e4taren visar nu ocks\u00e5 mikrofonen. Spel-m\u00e4taren r\u00e4ttad."
 }
