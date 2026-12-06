@@ -1,6 +1,6 @@
 {
- "version": 41,
- "sha256": "a470f2d97ce86f4754e8ba494fccf7f0591d1b1d1c213eac56a21fcbbc7673bd",
- "signature": "6d53ea0ad5f0d82b7c894696c90615b5a46c57df8e87bc78f48fa05e4c25fe168080692a58b7e4b0f040fbf404baefd61f1d779c53b8adf665f4a1513b9c600f",
- "notes": "Mikrofonrutan har en knapp, R\u00e4tta till, som st\u00e4ller ljudkabelns b\u00e5da \u00e4ndar p\u00e5 48000 Hz om de g\u00e5r i olika takt."
+ "version": 43,
+ "sha256": "0f858d0a35cbf0709cb2839e47e860101eb21775a9f8c3d70a72633f19822077",
+ "signature": "92f1116092b465fcb411bc4a9ba0dc6841a889d73eaf97d99b3d164ea9179253cdd3a8a4cf98e247d06bc75e4a827c5f967861d046d03d9f2c13dfc3f36df406",
+ "notes": "Everything in the app is now in English. New: a Test microphone button that suggests good mic settings."
 }
