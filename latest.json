@@ -1,6 +1,6 @@
 {
- "version": 37,
- "sha256": "2933d88673000edb6356fcf1e2793f3b45dda20f07d9e50d0d304b0ca1735e3e",
- "signature": "7bba64c0dec9e9eafe4ac077fe5438727b47e9aa8cd3d61e72e3113cb871bf364dd6f4089f881d6a3c334335b0be4aeb1d7a55300a85cc866ba2b01b41679900",
- "notes": "Mikrofonens inst\u00e4llningar scrollar ner\u00e5t ist\u00e4llet f\u00f6r \u00e5t sidan, och listan med program tar som mest halva bredden."
+ "version": 38,
+ "sha256": "d5cd6c1e80b0daf108419a627bd6d85cb56cfa9130328e852a8539947cad4d14",
+ "signature": "a062d724e7ca6cc222f5810ab4193930a50be307789d099c333129d26876dee92d515a6d5fd554f5dfc844e571f745e255adc17913e9da491100edd10507bd09",
+ "notes": "Mikrofonen sprakar inte l\u00e4ngre i Discord, och startar om av sig sj\u00e4lv om den tappas."
 }
