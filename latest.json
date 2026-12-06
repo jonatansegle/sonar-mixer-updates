@@ -1,6 +1,6 @@
 {
- "version": 38,
- "sha256": "d5cd6c1e80b0daf108419a627bd6d85cb56cfa9130328e852a8539947cad4d14",
- "signature": "a062d724e7ca6cc222f5810ab4193930a50be307789d099c333129d26876dee92d515a6d5fd554f5dfc844e571f745e255adc17913e9da491100edd10507bd09",
- "notes": "Mikrofonen sprakar inte l\u00e4ngre i Discord, och startar om av sig sj\u00e4lv om den tappas."
+ "version": 39,
+ "sha256": "1ce9058941e408cc81d342dc2a67b395add9138f70535a8acf505bd1a379a286",
+ "signature": "0b065cb394a0f6b0227a8d07091ee44de31fbd86d60ce5769d91426ce9c0b611f8bf06a2ef739ddef17e0bc8a53b6bfad0742167552acb9116a1b972c43b3b02",
+ "notes": "Mikrofonen: ord f\u00f6rsvinner inte l\u00e4ngre med tyst mikrofon, och det sprakar inte i b\u00f6rjan av orden."
 }
