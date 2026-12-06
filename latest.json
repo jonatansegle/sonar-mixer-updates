@@ -1,6 +1,6 @@
 {
- "version": 39,
- "sha256": "1ce9058941e408cc81d342dc2a67b395add9138f70535a8acf505bd1a379a286",
- "signature": "0b065cb394a0f6b0227a8d07091ee44de31fbd86d60ce5769d91426ce9c0b611f8bf06a2ef739ddef17e0bc8a53b6bfad0742167552acb9116a1b972c43b3b02",
- "notes": "Mikrofonen: ord f\u00f6rsvinner inte l\u00e4ngre med tyst mikrofon, och det sprakar inte i b\u00f6rjan av orden."
+ "version": 40,
+ "sha256": "5e9cd46a939ca091db210523071c7f8d4937dc7f3271161072513564a5bfe511",
+ "signature": "ec91896dc3e765466fa1fadbfc20e2d624025c2cf535a98f367a2af7089450e20bb649a3bd6b621179a3244a1bc962a035ab1ae2e895f1ee77d86360282bb807",
+ "notes": "Mikrofonen: tyst tal tas inte l\u00e4ngre f\u00f6r brus med b\u00e4sta kvalitet, s\u00e5 ord f\u00f6rsvinner och sprakar mindre i Discord."
 }
