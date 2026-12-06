@@ -1,6 +1,6 @@
 {
- "version": 27,
- "sha256": "0f9b3bb7989e858d3ef4ed5c90c53eaa3d80adfc0786756b8ed17db4555698d3",
- "signature": "4bb2f4534a543d75ee322fc0d75151c8944bdd4a6ba8158ecead6a2644e4433e3717ca76e3ff265358bcc87dc096e4ea1f4325fe1af3108ed26dff175e7e9b07",
- "notes": "Stream-m\u00e4taren visar nu ocks\u00e5 mikrofonen. Spel-m\u00e4taren r\u00e4ttad."
+ "version": 31,
+ "sha256": "4790d75dfc33dad41407f456820711d5de124310ed446fe648e1a41eaf473985",
+ "signature": "6e01e9dc006b091987f7d392318a16e383be63f81aafc597cb1835980459bbbc4f56120ef0f0aa0f69720c249ea2d137526107fd4c743cfc2208476bc68cb102",
+ "notes": "Mindre processorkraft. Nya program f\u00e5r r\u00e4tt volym direkt. F\u00f6nstret hackar inte n\u00e4r appen letar efter enheter."
 }
