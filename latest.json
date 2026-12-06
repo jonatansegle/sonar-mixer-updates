@@ -1,6 +1,6 @@
 {
- "version": 40,
- "sha256": "5e9cd46a939ca091db210523071c7f8d4937dc7f3271161072513564a5bfe511",
- "signature": "ec91896dc3e765466fa1fadbfc20e2d624025c2cf535a98f367a2af7089450e20bb649a3bd6b621179a3244a1bc962a035ab1ae2e895f1ee77d86360282bb807",
- "notes": "Mikrofonen: tyst tal tas inte l\u00e4ngre f\u00f6r brus med b\u00e4sta kvalitet, s\u00e5 ord f\u00f6rsvinner och sprakar mindre i Discord."
+ "version": 41,
+ "sha256": "a470f2d97ce86f4754e8ba494fccf7f0591d1b1d1c213eac56a21fcbbc7673bd",
+ "signature": "6d53ea0ad5f0d82b7c894696c90615b5a46c57df8e87bc78f48fa05e4c25fe168080692a58b7e4b0f040fbf404baefd61f1d779c53b8adf665f4a1513b9c600f",
+ "notes": "Mikrofonrutan har en knapp, R\u00e4tta till, som st\u00e4ller ljudkabelns b\u00e5da \u00e4ndar p\u00e5 48000 Hz om de g\u00e5r i olika takt."
 }
