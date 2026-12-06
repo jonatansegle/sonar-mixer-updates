@@ -1,6 +1,6 @@
 {
- "version": 33,
- "sha256": "5fdaf851cbf287f5449958ef28d3d029deb6ddfa62d4d1613415a8367fcbddaf",
- "signature": "04486ee37843304179a089165b0d02ef59207ad783475c0be7a12c59bb94a0cafb1413d79830607c5f8629c7e5300ee6d41d607a1e1b8f15e2c88a2662dbb307",
- "notes": "Startar direkt n\u00e4r du loggar in. L\u00e4gre processoranv\u00e4ndning."
+ "version": 34,
+ "sha256": "00ddc415fdb83c012988164d0c891c65e066e819603206f4ec23c21b11a027dd",
+ "signature": "0c5a177bf6300e648bb4718f8a9ce5478bc077bec02980b8e6c1bd684271e7fb33e18994c5d00f9853a6b2b8580afd1f06381a5fcee3a2fa853912191572cb09",
+ "notes": "Kanaler du l\u00e4gger till eller tar bort kommer appen ih\u00e5g, \u00e4ven efter omstart av datorn."
 }
