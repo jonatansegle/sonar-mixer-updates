@@ -1,6 +1,6 @@
 {
- "version": 31,
- "sha256": "4790d75dfc33dad41407f456820711d5de124310ed446fe648e1a41eaf473985",
- "signature": "6e01e9dc006b091987f7d392318a16e383be63f81aafc597cb1835980459bbbc4f56120ef0f0aa0f69720c249ea2d137526107fd4c743cfc2208476bc68cb102",
- "notes": "Mindre processorkraft. Nya program f\u00e5r r\u00e4tt volym direkt. F\u00f6nstret hackar inte n\u00e4r appen letar efter enheter."
+ "version": 33,
+ "sha256": "5fdaf851cbf287f5449958ef28d3d029deb6ddfa62d4d1613415a8367fcbddaf",
+ "signature": "04486ee37843304179a089165b0d02ef59207ad783475c0be7a12c59bb94a0cafb1413d79830607c5f8629c7e5300ee6d41d607a1e1b8f15e2c88a2662dbb307",
+ "notes": "Startar direkt n\u00e4r du loggar in. L\u00e4gre processoranv\u00e4ndning."
 }
