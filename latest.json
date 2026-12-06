@@ -1,6 +1,6 @@
 {
- "version": 34,
- "sha256": "00ddc415fdb83c012988164d0c891c65e066e819603206f4ec23c21b11a027dd",
- "signature": "0c5a177bf6300e648bb4718f8a9ce5478bc077bec02980b8e6c1bd684271e7fb33e18994c5d00f9853a6b2b8580afd1f06381a5fcee3a2fa853912191572cb09",
- "notes": "Kanaler du l\u00e4gger till eller tar bort kommer appen ih\u00e5g, \u00e4ven efter omstart av datorn."
+ "version": 36,
+ "sha256": "cd07017f24c833acdd816434a0e9f2a7074d14ec2962f624d14049e20f10b47d",
+ "signature": "e31bde9f60f0c93447231cb2a3605c6ad9545ae93ae20f320fd1456adfc7c4a5f01c0ea98c11f6498389f78ccf736dd92c7ec704615b26a168862784ffbf900a",
+ "notes": "Varje ruta kan f\u00e4llas ihop med pilen, allt ryms i f\u00f6nstret oavsett storlek, mikrofonens inst\u00e4llningar ligger i mikrofonrutan och ChatMix finns under Inst\u00e4llningar."
 }
